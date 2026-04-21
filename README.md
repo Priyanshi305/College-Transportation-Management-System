@@ -65,3 +65,44 @@ FSD PROJ
         └── User.js 
         └── Vehicle.js 
 │ └── server.js
+
+**Installation & Setup:**
+1️. Clone the repository
+git clone 
+
+2️. Setup Backend
+cd backend
+npm install
+
+Start backend server:
+node server.js
+
+3️. Setup Frontend
+cd fsd
+npm install
+npm start
+
+**Usage:**
+Open the app in browser (usually http://localhost:3000)
+Navigate using the navbar:
+Passengers
+Employees
+Vehicles
+Routes
+Registration
+Payments
+Submit forms to store data in MongoDB via Express APIs
+
+**Workflow:**
+User fills form (frontend)
+React sends request using Axios
+Express API processes request
+Data is stored in MongoDB
+Response is sent back to frontend
+
+**Future Improvements:**
+User authentication (login/signup)
+Role-based access control
+Real-time vehicle tracking
+Integration with maps (GPS tracking)
+Notification system for payments and routes
